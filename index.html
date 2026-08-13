@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мирзозода Нуриддин — Frontend Developer & Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/2.44.0/iconfont/tabler-icons.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container header-inner">
+    <div class="logo">Ном<span class="grad-text">Dev</span></div>
+
+    <nav class="nav" id="nav">
+      <a href="#hero" data-i18n="nav_home">Асосӣ</a>
+      <a href="#about" data-i18n="nav_about">Дар бораи ман</a>
+      <a href="#skills" data-i18n="nav_skills">Малакаҳо</a>
+      <a href="#projects" data-i18n="nav_projects">Лоиҳаҳо</a>
+      <a href="#services" data-i18n="nav_services">Хидматҳо</a>
+      <a href="#contact" data-i18n="nav_contact">Тамос</a>
+    </nav>
+
+    <div class="header-right">
+      <div class="lang-switch" id="lang-switch">
+        <button class="lang-btn active" data-lang="tg">ТҶ</button>
+        <button class="lang-btn" data-lang="ru">РУ</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <button class="burger" id="burger" aria-label="Menu"><i class="ti ti-menu-2"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-glow"></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <div class="badge"><span class="dot"></span><span data-i18n="hero_badge">Дизайнер ва Frontend Developer</span></div>
+      <h1 class="hero-title">
+        <span data-i18n="hero_title_1">Ман на танҳо код менависам —</span><br>
+        <span class="grad-text" data-i18n="hero_title_2">ман идеяро ба реаллият табдил медиҳам</span>
+      </h1>
+      <p class="hero-desc" data-i18n="hero_desc">Frontend Development ва UI/UX дизайн. Донишҷӯи Донишгоҳи давлатии тиҷорати Тоҷикистон. Меомӯзам ва ба дигарон низ ёд медиҳам.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary" data-i18n="hero_btn_contact">Тамос гиред</a>
+        <a href="#projects" class="btn btn-outline" data-i18n="hero_btn_projects">Лоиҳаҳо</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><p class="stat-num">12+</p><p class="stat-label" data-i18n="stat_projects">лоиҳаҳои иҷрошуда</p></div>
+        <div class="stat"><p class="stat-num">2</p><p class="stat-label" data-i18n="stat_fields">соҳа: код ва дизайн</p></div>
+        <div class="stat"><p class="stat-num">3</p><p class="stat-label" data-i18n="stat_langs">забон дар сайт</p></div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="photo-glow"></div>
+      <div class="photo-frame">
+        <img src="photo.jpg" alt="Мирзозода Нуриддин" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-placeholder" style="display:none;">
+          <i class="ti ti-photo"></i>
+          <p data-i18n="photo_placeholder">Ҷои сурати шумо</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head">
+      <div class="badge"><span data-i18n="about_badge">Дар бораи ман</span></div>
+      <h2 data-i18n="about_title">Каме дар бораи <span class="grad-text" data-i18n-span="about_title_grad">роҳи ман</span></h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-text" data-i18n="about_text">Ман Мирзозода Нуриддин ҳастам, донишҷӯи Донишгоҳи давлатии тиҷорати Тоҷикистон. Дар баробари таҳсил, ман фронтенд девелопментро ва дизайнро амиқ меомӯзам. Мақсади асосии ман на танҳо сохтани сайтҳои зебо ва коргар аст, балки ин донишро ба дигар ҷавонон низ омӯзонидан аст — то онҳо низ битавонанд роҳи худро дар IT пайдо кунанд.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-head">
+      <div class="badge"><span data-i18n="skills_badge">Малакаҳои ман</span></div>
+      <h2 data-i18n-html="skills_title">Ду соҳа — <span class="grad-text">як мутахассис</span></h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card hover-lift">
+        <div class="skill-icon grad-bg-1"><i class="ti ti-code"></i></div>
+        <p class="skill-name" data-i18n="skill_frontend">Frontend Development</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
+        </div>
+      </div>
+      <div class="skill-card hover-lift">
+        <div class="skill-icon grad-bg-2"><i class="ti ti-palette"></i></div>
+        <p class="skill-name" data-i18n="skill_design">UI/UX Дизайн</p>
+        <div class="tags">
+          <span>Figma</span><span>Adobe XD</span><span data-i18n="skill_colortheory">Рангшиносӣ</span><span>Prototype</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-head">
+      <div class="badge"><span data-i18n="projects_badge">Портфолио</span></div>
+      <h2 data-i18n-html="projects_title">Лоиҳаҳои <span class="grad-text">охирин</span></h2>
+      <p class="section-sub" data-i18n="projects_sub">Намунаи корҳои ман дар код ва дизайн</p>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card hover-lift">
+        <div class="project-thumb thumb-1"><i class="ti ti-browser"></i></div>
+        <div class="project-body">
+          <p class="project-name" data-i18n="project_1_name">Лоиҳаи 1</p>
+          <p class="project-tag">React · Landing page</p>
+        </div>
+      </div>
+      <div class="project-card hover-lift">
+        <div class="project-thumb thumb-2"><i class="ti ti-device-mobile"></i></div>
+        <div class="project-body">
+          <p class="project-name" data-i18n="project_2_name">Лоиҳаи 2</p>
+          <p class="project-tag">Figma · UI Kit</p>
+        </div>
+      </div>
+      <div class="project-card hover-lift">
+        <div class="project-thumb thumb-3"><i class="ti ti-layout-dashboard"></i></div>
+        <div class="project-body">
+          <p class="project-name" data-i18n="project_3_name">Лоиҳаи 3</p>
+          <p class="project-tag">Dashboard UI</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head">
+      <div class="badge"><span data-i18n="services_badge">Хидматҳо</span></div>
+      <h2 data-i18n-html="services_title">Ман инчунин <span class="grad-text">ёд медиҳам</span></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card hover-lift">
+        <i class="ti ti-code service-icon c1"></i>
+        <p class="service-title" data-i18n="service_1_title">Дарсҳои Frontend</p>
+        <p class="service-desc" data-i18n="service_1_desc">Аз асос то React, инфиродӣ ё гурӯҳӣ, онлайн.</p>
+      </div>
+      <div class="service-card hover-lift">
+        <i class="ti ti-palette service-icon c2"></i>
+        <p class="service-title" data-i18n="service_2_title">Дарсҳои Дизайн</p>
+        <p class="service-desc" data-i18n="service_2_desc">UI/UX принсипҳо, Figma, рангшиносӣ.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RATING -->
+<section class="section" id="rating">
+  <div class="container">
+    <div class="section-head">
+      <div class="badge"><span data-i18n="rating_badge">Фикри шумо муҳим аст</span></div>
+      <h2 data-i18n-html="rating_title">Ба сайт <span class="grad-text-gold">баҳо диҳед</span></h2>
+    </div>
+    <div class="rating-card">
+      <div class="stars" id="stars">
+        <i class="ti ti-star" data-val="1"></i>
+        <i class="ti ti-star" data-val="2"></i>
+        <i class="ti ti-star" data-val="3"></i>
+        <i class="ti ti-star" data-val="4"></i>
+        <i class="ti ti-star" data-val="5"></i>
+      </div>
+      <p class="rating-summary" id="rating-summary" data-i18n="rating_no_votes">Ҳанӯз баҳо дода нашудааст — аввалин шавед</p>
+      <textarea id="rating-comment" data-i18n-placeholder="rating_placeholder" placeholder="Фикри худро нависед..." rows="2"></textarea>
+      <p class="form-error" id="rating-error"></p>
+      <button class="btn btn-gold" id="rating-submit" data-i18n="rating_submit">Фиристодани баҳо</button>
+      <div class="reviews-list" id="reviews-list"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-card">
+      <div class="section-head">
+        <h2 data-i18n-html="contact_title">Бо ман <span class="grad-text">тамос гиред</span></h2>
+        <p class="section-sub" data-i18n="contact_sub">Савол доред ё лоиҳа муҳокима кардан мехоҳед?</p>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <input type="text" id="cf-name" data-i18n-placeholder="contact_name" placeholder="Номи шумо">
+        <input type="email" id="cf-email" data-i18n-placeholder="contact_email" placeholder="Email">
+        <textarea id="cf-message" rows="3" data-i18n-placeholder="contact_message" placeholder="Паёми шумо"></textarea>
+        <p class="form-error" id="contact-error"></p>
+        <button type="submit" class="btn btn-primary" data-i18n="contact_send">Фиристодан</button>
+      </form>
+      <div class="contact-info">
+        <p><i class="ti ti-user"></i> Мирзозода Нуриддин</p>
+        <p><i class="ti ti-mail"></i> mirzozoda272@gmail.com</p>
+      </div>
+      <div class="socials">
+        <a href="#" aria-label="GitHub"><i class="ti ti-brand-github"></i></a>
+        <a href="#" aria-label="Telegram"><i class="ti ti-brand-telegram"></i></a>
+        <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> Мирзозода Нуриддин</p>
+    <p data-i18n="footer_made">Сохта бо <span class="heart">♥</span> дар Тоҷикистон</p>
+  </div>
+</footer>
+
+<!-- WHATSAPP CHAT BUTTON -->
+<!-- Рақами телефонро дар script.js, тағйири WHATSAPP_NUMBER, гузоред -->
+<a href="#" id="whatsapp-btn" class="whatsapp-btn" target="_blank" rel="noopener">
+  <div class="wa-icon"><i class="ti ti-brand-whatsapp"></i></div>
+  <span data-i18n="whatsapp_text">Дар WhatsApp нависед</span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
